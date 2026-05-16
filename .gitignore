@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pycache/
+*.pyc
+database/trackit.db
+.streamlit/secrets.toml

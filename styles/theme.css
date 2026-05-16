@@ -1,0 +1,317 @@
+:root {
+  --green: #1f8f55;
+  --deep-green: #0e4f35;
+  --mint: #e8f7ee;
+  --ink: #18332a;
+  --muted: #65756f;
+  --line: #dbe8df;
+  --panel: #ffffff;
+}
+
+.stApp {
+  background: linear-gradient(180deg, #f5fbf7 0%, #eef8f1 100%);
+  color: var(--ink);
+}
+
+[data-testid="stSidebar"] {
+  background: #103d2b;
+}
+
+[data-testid="stSidebar"] * {
+  color: #f4fff8;
+}
+
+.sidebar-brand {
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.app-hero {
+  background: linear-gradient(135deg, #0f5c3b 0%, #23965b 52%, #82d5a3 100%);
+  color: white;
+  border-radius: 8px;
+  padding: 1.5rem 1.6rem;
+  margin: 0.25rem 0 1.35rem;
+  box-shadow: 0 12px 28px rgba(16, 61, 43, 0.14);
+}
+
+.app-hero h1 {
+  margin: 0.1rem 0 0.35rem;
+  font-size: 2rem;
+  letter-spacing: 0;
+}
+
+.app-hero p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 0.76rem;
+  letter-spacing: 0.08rem;
+}
+
+.metric-card,
+.insight-card,
+.badge-card,
+.profile-card,
+.congrats-card,
+.weather-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 8px 22px rgba(24, 51, 42, 0.07);
+}
+
+.metric-card span,
+.metric-card small,
+.badge-card span,
+.profile-card small {
+  display: block;
+  color: var(--muted);
+}
+
+.metric-card strong {
+  display: block;
+  font-size: 1.55rem;
+  margin: 0.2rem 0;
+  color: var(--deep-green);
+}
+
+.insight-card {
+  border-left: 5px solid var(--green);
+  margin: 0.55rem 0;
+}
+
+.congrats-card {
+  margin: 1rem 0;
+  background: #f4fff8;
+  border-color: #b7e7c8;
+}
+
+.congrats-card small {
+  color: var(--green);
+  display: block;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.congrats-card strong {
+  display: block;
+  color: var(--deep-green);
+  font-size: 1.35rem;
+  margin: 0.2rem 0;
+}
+
+.congrats-card p {
+  color: var(--ink);
+  margin-bottom: 0;
+}
+
+.news-card {
+  display: block;
+  min-height: 10.25rem;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 0.8rem;
+  box-shadow: 0 8px 22px rgba(24, 51, 42, 0.07);
+  text-decoration: none;
+}
+
+.news-card small,
+.news-card span {
+  display: block;
+  color: var(--muted);
+}
+
+.news-card strong {
+  display: block;
+  color: var(--deep-green);
+  margin: 0.35rem 0;
+  font-size: 1.02rem;
+}
+
+.news-card:hover {
+  border-color: var(--green);
+}
+
+.weather-card {
+  min-height: 11.8rem;
+  background: linear-gradient(135deg, #ffffff 0%, #e8f7ee 100%);
+}
+
+.weather-card.empty {
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+}
+
+.weather-card small {
+  display: block;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.weather-card strong {
+  display: block;
+  color: var(--deep-green);
+  font-size: 1.55rem;
+  margin: 0.5rem 0 0.9rem;
+}
+
+.weather-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.weather-grid span {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--muted);
+  padding: 0.55rem;
+}
+
+.weather-grid b {
+  color: var(--ink);
+}
+
+.week-strip {
+  margin-bottom: 1rem;
+}
+
+.day-pill {
+  min-height: 6.6rem;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.75rem 0.45rem;
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(24, 51, 42, 0.06);
+}
+
+.day-pill strong,
+.day-pill span,
+.day-pill b {
+  display: block;
+}
+
+.day-pill strong {
+  color: var(--deep-green);
+  font-size: 0.95rem;
+}
+
+.day-pill span {
+  color: var(--muted);
+  font-size: 0.78rem;
+  margin: 0.25rem 0 0.45rem;
+}
+
+.day-pill b {
+  font-size: 1.35rem;
+  color: #9ca7a2;
+}
+
+.day-pill.done {
+  background: #e8f7ee;
+  border-color: #9dddb7;
+}
+
+.day-pill.done b {
+  color: var(--green);
+}
+
+.day-pill.today {
+  outline: 2px solid var(--green);
+}
+
+.badge-card {
+  min-height: 5.5rem;
+  margin-bottom: 0.75rem;
+  background: #fbfdf9;
+}
+
+.badge-card strong {
+  color: var(--deep-green);
+}
+
+.profile-card h3 {
+  margin-top: 0;
+  color: var(--deep-green);
+}
+
+.profile-card p {
+  margin: 0.35rem 0;
+  color: var(--muted);
+}
+
+.auth-heading {
+  max-width: 760px;
+  margin: 2.5rem 0 1rem;
+  padding: 1.5rem;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 18px 40px rgba(24, 51, 42, 0.1);
+}
+
+.auth-heading h1 {
+  color: var(--deep-green);
+  font-size: 3.25rem;
+  margin: 0.1rem 0 0.5rem;
+  letter-spacing: 0;
+}
+
+.auth-heading p {
+  color: var(--muted);
+  margin-bottom: 0;
+}
+
+.auth-heading .eyebrow {
+  color: var(--green);
+  margin-bottom: 0.25rem;
+}
+
+label,
+[data-testid="stWidgetLabel"],
+[data-testid="stMarkdownContainer"] p {
+  color: var(--ink);
+}
+
+[role="radiogroup"] label {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.6rem 0.85rem;
+  color: var(--ink);
+}
+
+[role="radiogroup"] label p {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+div.stButton > button,
+div[data-testid="stFormSubmitButton"] button {
+  background: var(--green);
+  border: 1px solid var(--green);
+  color: white;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+div.stButton > button:hover,
+div[data-testid="stFormSubmitButton"] button:hover {
+  background: var(--deep-green);
+  border-color: var(--deep-green);
+  color: white;
+}
